@@ -15,4 +15,3 @@ You-thats right, YOU, are going to be building a **personalized web tool in 60-8
 2. Install dependencies:
    ```bash
    pip install -r requirements.txt
-```

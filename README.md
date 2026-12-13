@@ -1,4 +1,4 @@
-# context-hs-workshop
+# The Context.Dev High School Workshop
 The **'BEST'** High School Beginner Builder Workshop: Building a Live Opportunity Radar and a Auto-Branded Site
 Powered by......(drummroll pls)....Context.Dev!!!!!! **(https://context.dev)**
 

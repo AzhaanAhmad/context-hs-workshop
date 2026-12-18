@@ -12,5 +12,5 @@ brand = client.brand.retrieve(type="by_domain", domain="linear.app")
 print("Brand Retrieved:", brand.brand.title if brand.brand else "Not found")
 
 # 2. Test searching for live high school hackathons
-results = client.web.search(query="high school AI hackathon 2027 registration open")
+results = client.search(query="high school AI hackathon 2027 registration open")
 print("Search Results:", results)
